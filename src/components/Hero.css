@@ -34,12 +34,6 @@
   z-index: 0;
 }
 
-/* ── Navbar above canvas ── */
-.hero > div:first-of-type {
-  position: relative;
-  z-index: 10;
-}
-
 /* ── Hero content above canvas ── */
 .hero-content {
   position: absolute;
@@ -56,7 +50,8 @@
 /* ── Left panel ──────────────────────────── */
 .left {
   position: absolute;
-  bottom: 50px;
+  top: calc(50% - 150px);
+  transform: translateY(-50%);
   left: 50px;
   width: 300px;
   display: flex;
@@ -152,7 +147,8 @@
 /* ── Right panel ─────────────────────────── */
 .right {
   position: absolute;
-  bottom: 100px;
+  top: calc(50% - 150px);
+  transform: translateY(-50%);
   right: -50px;
   display: flex;
   flex-direction: column;
